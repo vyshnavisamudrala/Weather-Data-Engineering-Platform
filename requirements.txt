@@ -1,0 +1,17 @@
+# ── Streamlit Dashboard ───────────────────────────────────────────────────────
+streamlit>=1.32.0
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.20.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+
+# ── Airflow & Providers ───────────────────────────────────────────────────────
+apache-airflow>=2.8.0
+apache-airflow-providers-postgres>=5.10.0
+apache-airflow-providers-http>=4.10.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+requests>=2.31.0
+pendulum>=3.0.0
+python-dotenv>=1.0.0
